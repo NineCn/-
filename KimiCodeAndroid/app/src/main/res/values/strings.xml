@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">KimiCoder</string>
+    <string name="accessibility_desc">用于在你发起手机操作任务时，让 KimiCoder 截屏理解界面并代为执行点击、滑动和输入。不会拦截你的手指触摸或按键，可随时按返回键、电源键或在设置中关闭。</string>
+</resources>

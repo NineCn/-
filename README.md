@@ -8,7 +8,7 @@
 
 **当前版本：v3.2**　·　**平台：Android**　·　**作者：Nine · 中国南京理工大学**
 
-[下载最新 APK](https://github.com/NineCn/-/releases/download/v3.2/KimiCoder-3.2.apk)　·　[查看 Release](https://github.com/NineCn/-/releases/tag/v3.2)　·　[联系作者](#作者与联系)
+[下载最新 APK](https://github.com/NineCn/KimiCoder-Android/releases/download/v3.2/KimiCoder-3.2.apk)　·　[查看 Release](https://github.com/NineCn/KimiCoder-Android/releases/tag/v3.2)　·　[联系作者](#作者与联系)
 
 </div>
 
@@ -82,14 +82,15 @@ KimiCoder 采用 **BYOK（Bring Your Own Key，自带 API Key）** 模式，不�
 | 项目 | 信息 |
 | --- | --- |
 | 版本号 | v3.2（versionCode 54） |
-| 安装包 | [KimiCoder-3.2.apk](https://github.com/NineCn/-/releases/download/v3.2/KimiCoder-3.2.apk) |
+| 安装包 | [KimiCoder-3.2.apk](https://github.com/NineCn/KimiCoder-Android/releases/download/v3.2/KimiCoder-3.2.apk) |
 | 文件大小 | 135,052,957 字节（约 128.8 MiB） |
 | 发布日期 | 2026-12-24 |
 | SHA-256 | `20e18b5d3bcbf7d7bd0195e44bb438118203b3f0577672cfeb2c6deda095a827` |
+| 源码归档 | [KimiCoder-3.2-source.zip](https://github.com/NineCn/KimiCoder-Android/releases/download/v3.2/KimiCoder-3.2-source.zip)（128,034,988 字节） |
 
 ### 安装步骤
 
-1. 打开 [Releases 页面](https://github.com/NineCn/-/releases/tag/v3.2)，下载最新版 `KimiCoder-3.2.apk`。
+1. 打开 [Releases 页面](https://github.com/NineCn/KimiCoder-Android/releases/tag/v3.2)，下载最新版 `KimiCoder-3.2.apk`。
 2. 在手机文件管理器中点击安装包，按系统提示允许本次来源安装未知应用。
 3. 首次打开后，按照引导添加模型供应商，填写自己的 API Key 并选择模型。
 4. 如需让 Agent 访问公共文件、相册或操作屏幕，可在设置中按需授予文件、媒体、悬浮窗和无障碍权限；不启用屏幕操作也可正常使用核心对话与编程功能。
@@ -107,6 +108,20 @@ KimiCoder 采用 **BYOK（Bring Your Own Key，自带 API Key）** 模式，不�
 | 运行时 | 内置 Android 适配版 Node.js、Termux `bash`、`rg`、`fd`、`git` 及 ELF 依赖，支持 `arm64-v8a` / `x86_64` |
 | 设备能力 | Kotlin 原生桥接、系统文件选择器、无障碍服务、悬浮窗、本地 HTTP MCP 工具与统一配置管理 |
 | 配置与数据 | 配置存放于应用私有目录，`config.toml` 管理供应商与模型，`mcp.json` 注册手机设备能力 |
+
+---
+
+## 工程源码与目录结构
+
+本仓库公开 **KimiCoder 3.2 的完整工程源码**，可直接在线浏览、下载与参与改进：
+
+| 目录 / 文件 | 内容 |
+| --- | --- |
+| [`KimiCodeAndroid/`](./KimiCodeAndroid/) | Android 客户端工程：Kotlin 原生桥、主界面、无障碍服务、悬浮窗、本地文件服务、MCP、Gradle 配置、资源、离线打包的 `server.mjs` 与 Android 原生运行库；详见 [Android 工程说明](./KimiCodeAndroid/README.md) |
+| [`kimi-code-official/`](./kimi-code-official/) | 手机端界面改造与本地引擎打包所依赖的 Kimi Code 源码，包含适配改动、资源、测试与文档；上游 MIT 许可保留于 [LICENSE](./kimi-code-official/LICENSE) |
+| [`README.md`](./README.md) | 项目介绍、版本信息、下载安装与使用说明 |
+
+完整源码归档 [KimiCoder-3.2-source.zip](https://github.com/NineCn/KimiCoder-Android/releases/download/v3.2/KimiCoder-3.2-source.zip) 同时附在 [v3.2 Release](https://github.com/NineCn/KimiCoder-Android/releases/tag/v3.2) 中，方便离线保存与校验。仓库中的 `KimiCodeAndroid/` 与 `kimi-code-official/` 即该归档解压后的工程目录。
 
 ---
 
